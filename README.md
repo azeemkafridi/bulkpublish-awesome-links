@@ -182,6 +182,7 @@
 - [X MCP](https://github.com/CancelYourSaas/x-mcp) — MIT-licensed MCP server for X.
 - [Adspy (adspy.sh)](https://www.adspy.sh/) — paid ad research MCP service with a 3-day trial for public Meta and Google ads and organic posts.
 - [Kite (kite.new)](https://kite.new) — agent-first design canvas with a hosted MCP server and Figma export.
+- [BulkPublish](https://www.bulkpublish.com) — social media scheduler with a hosted MCP server for drafting, scheduling and publishing posts to 15 networks; free plan available.
 
 <h3 id="design--web">Design & Web</h3>
 
